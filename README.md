@@ -1,99 +1,96 @@
-<!--
-**hippieZhou/hippieZhou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm hippieZhou 👋
 
-Here are some ideas to get you started:
+**Software Engineer @ Thoughtworks** · Full-Stack .NET · Cloud-Native · WinUI 3 App Maker
 
-- 🔭 I'm currently working on ...
-- 🌱 I'm currently learning ...
-- 👯 I'm looking to collaborate on ...
-- 🤔 I'm looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<div align="center">
-
-<a href="https://hippiezhou.github.io/" target="_blank"><img alt="Hello, I'm hippiezhou. I like open source!" src="./assets/gh-readme-header.png" /></a></p>
-
-<a href="https://hippiezhou.github.io">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Charis+SIL&size=30&duration=3000&color=1AACF7&center=true&vCenter=true&lines=Hi%2C+there+👋!;Nice+to+meet+you!">
-</a>
-
-![GitHub license](https://img.shields.io/github/license/hippieZhou/hippiezhou)
-![GitHub repo size in bytes](https://img.shields.io/github/repo-size/hippiezhou/hippiezhou)
-![GitHub last commit (branch)](https://img.shields.io/github/last-commit/hippieZhou/hippiezhou)
-![github-profile-views-counter](https://komarev.com/ghpvc/?username=hippiezhou)
-
-</div>
+<p>
+  <a href="https://hippiezhou.github.io/" target="_blank"><img src="https://img.shields.io/badge/Blog-FF5722?style=flat-square&logo=blogger&logoColor=white" alt="Blog" /></a>
+  <a href="https://x.com/hippiezhou_io" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://linkedin.com/in/hippiezhou" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hippiezhou@outlook.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=hippiezhou&style=flat-square&color=5B5CE6" alt="Profile Views" />
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Software Engineer** at **Thoughtworks** with over **10 years of experience** in C# and .NET development. I specialize in building robust, scalable applications across the full technology stack - from client-side applications to enterprise-grade backend services.
+I'm a **Software Engineer** at **Thoughtworks** with **10+ years of experience** in **C# / .NET** full-stack development — from enterprise backend services and legacy system modernization to native Windows desktop applications.
 
-### 🎯 What I Do
+- 🏗️ **Modernization & Cloud-Native** — Migrating legacy `.NET Framework` monoliths to modern `.NET`, distributed microservices, and Kubernetes.
+- 🪟 **Modern Windows Apps** — Crafting responsive, Fluent Design desktop apps with **WinUI 3**, **WPF**, and **XAML**.
+- 🌱 **Currently Exploring** — Advanced cloud-native patterns, WinUI 3 capabilities, and `.NET` performance tuning.
+- 💬 **Ask Me About** — C# / .NET architecture, legacy system migration, microservices on Kubernetes, and WinUI 3 development.
 
-- **Full-Stack .NET Development** - Building end-to-end solutions using the Microsoft technology stack
-- **Legacy System Modernization** - Transforming and upgrading legacy applications to modern architectures
-- **Microservices Architecture** - Designing and implementing distributed systems with Kubernetes
-- **Modern UI Development** - Creating beautiful, responsive applications with WinUI 3
-- **Cloud-Native Solutions** - Deploying and managing applications in containerized environments
+---
 
-### 🛠️ Core Technologies
+## 📱 Featured Apps
 
-<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <a href="https://github.com/hippieZhou/BinggoWallpapers"><img src="https://raw.githubusercontent.com/hippieZhou/BinggoWallpapers/main/assets/AppIcon.png" alt="Binggo Wallpapers" width="44" height="44" /></a><br />
+        <strong><a href="https://github.com/hippieZhou/BinggoWallpapers">Binggo Wallpapers</a></strong>
+      </p>
+      <p><sub>Open-source Bing daily wallpaper app with 4K support and real-time filters.</sub></p>
+      <p><code>WinUI 3</code> <code>Fluent Design</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <a href="https://github.com/hippieZhou/wooden-fish"><img src="https://raw.githubusercontent.com/hippieZhou/wooden-fish/main/assets/AppIcon.png" alt="Wooden Fish" width="44" height="44" /></a><br />
+        <strong><a href="https://github.com/hippieZhou/wooden-fish">Wooden Fish</a></strong>
+      </p>
+      <p><sub>Minimalist electronic wooden fish app for relaxation and stress relief.</sub></p>
+      <p><code>WinUI 3</code> <code>.NET</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <a href="https://github.com/hippieZhou/DbStudio"><img src="https://raw.githubusercontent.com/hippieZhou/DbStudio/main/assets/AppIcon.png" alt="Db Studio" width="44" height="44" /></a><br />
+        <strong><a href="https://github.com/hippieZhou/DbStudio">Db Studio</a></strong>
+      </p>
+      <p><sub>Modern Windows database management client built on the latest .NET stack.</sub></p>
+      <p><code>.NET 11</code> <code>WPF</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <a href="https://github.com/hippieZhou/Calmio-Hub"><img src="https://raw.githubusercontent.com/hippieZhou/Calmio-Hub/main/assets/AppIcon.png" alt="Calmio · 轻静" width="44" height="44" /></a><br />
+        <strong><a href="https://github.com/hippieZhou/Calmio-Hub">Calmio · 轻静</a></strong>
+      </p>
+      <p><sub>Windows 11 ambient sound &amp; white noise app with multi-track shader visuals.</sub></p>
+      <p><code>WinUI 3</code> <code>Win2D</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p>
+        <a href="https://github.com/hippieZhou/Lumio"><img src="https://raw.githubusercontent.com/hippieZhou/Lumio/main/assets/AppIcon.png" alt="Lumio · 映流" width="44" height="44" /></a><br />
+        <strong><a href="https://github.com/hippieZhou/Lumio">Lumio · 映流</a></strong>
+      </p>
+      <p><sub>Native Windows IPTV player crafted with clean Fluent Design for live TV.</sub></p>
+      <p><code>WinUI 3</code> <code>.NET</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p>
+        <a href="https://github.com/hippieZhou/winapp-store-screenshots"><img src="https://raw.githubusercontent.com/hippieZhou/winapp-store-screenshots/main/assets/app-icon.png" alt="WinApp Store Screenshots" width="44" height="44" /></a><br />
+        <strong><a href="https://github.com/hippieZhou/winapp-store-screenshots">WinApp Store Screenshots</a></strong>
+      </p>
+      <p><sub>Tool for generating polished Microsoft Store screenshots for Windows apps.</sub></p>
+      <p><code>Windows</code> <code>Microsoft Store</code></p>
+    </td>
+  </tr>
+</table>
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=.net&logoColor=white)
-![WinUI](https://img.shields.io/badge/WinUI-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2496ED?style=for-the-badge&logo=github-actions&logoColor=white)
+---
 
-</div>
+## 🛠️ Tech Stack
 
-### 🔧 Technical Expertise
-
-- **Backend Development**: ASP.NET Core, Web APIs, Entity Framework, SignalR
-- **Frontend Development**: WinUI 3, XAML, MVVM Pattern, Modern Windows Apps
-- **DevOps & Cloud**: Kubernetes, Docker, Azure DevOps, CI/CD Pipelines, Buildkite
-- **Database**: SQL Server, Entity Framework Core, Database Design
-- **Architecture**: Microservices, REST APIs, Event-Driven Architecture
-- **Legacy Modernization**: .NET Framework to .NET Core/.NET 6+, Monolith to Microservices, Database Migration, Legacy System Migration
-- **Testing**: Unit Testing, Integration Testing, Test-Driven Development
-
-### 🌱 Currently Learning
-
-- **Cloud-Native Patterns** - Exploring advanced microservices patterns
-- **Modern UI Frameworks** - Staying updated with the latest WinUI 3 features
-- **Performance Optimization** - Deep diving into .NET performance tuning
-
-### 💬 Ask Me About
-
-- C# best practices and advanced language features
-- .NET Core/Framework development strategies
-- Legacy system modernization and migration strategies
-- Microservices architecture and Kubernetes deployment
-- WinUI 3 application development and modern Windows apps
-- Database design and Entity Framework optimization
-- Software architecture and design patterns
-
-### 📫 How to Reach Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hippiezhou)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/hippiezhou_io)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hippiezhou@outlook.com)
-[![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://hippiezhou.github.io)
-
-</div>
-
-### ⚡ Fun Fact
-
-When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community. I believe in continuous learning and helping others grow in their software development journey.
+| Area | Technologies |
+| :--- | :--- |
+| **Backend & Data** | `C#` · `.NET` · `ASP.NET Core` · `EF Core` · `SQL Server` |
+| **Desktop UI** | `WinUI 3` · `WPF` · `XAML` |
+| **Cloud & DevOps** | `Docker` · `Kubernetes` · `Azure DevOps` · `GitHub Actions` |
 
 ---
 
